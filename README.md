@@ -91,34 +91,30 @@
 
 </div>
 
-
-
-
-
-
 <br>
+
+
 <h2 align="center"><i>Estatísticas</i></h2>
-<div style="
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  margin-top: 20px;
-  flex-wrap: wrap;
-"  width="100%">
 
-   <img src="https://streak-stats.demolab.com?user=Joao-Inacio&locale=pt-br&mode=daily&theme=dark&hide_border=false&border_radius=5&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff" width="400" />
-  
-<img
-  src="https://github-stats-extended.vercel.app/api?username=Joao-Inacio&show_icons=true&theme=dark&hide_border=false&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff"
-  width="400"
-  alt="GitHub Stats"
-/>
-
-
-</div>
-
-
+<table align="center" border="0" cellpadding="0" cellspacing="0"
+  style="border: none; border-collapse: collapse;">
+  <tr style="border: none;">
+    <td style="border: none;">
+      <img
+        src="https://streak-stats.demolab.com?user=Joao-Inacio&locale=pt-br&mode=daily&theme=dark&hide_border=true&border_radius=5&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff"
+        width="400"
+        alt="GitHub Streak Stats"
+      />
+    </td>
+    <td style="border: none;">
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=Joao-Inacio&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff"
+        width="400"
+        alt="GitHub Stats"
+      />
+    </td>
+  </tr>
+</table>
 
 
 
@@ -127,8 +123,3 @@
   alt="GitHub Activity Graph"
   width="100%"
 />
-
-
-
-
-
