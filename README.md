@@ -2,9 +2,15 @@
 <h2></h2>
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/joao-inacio-sn/" target="_blank" style="margin-right: 10px;">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" height="30">
-  </a>
+
+<a href="https://www.linkedin.com/in/joao-inacio-sn/" target="_blank">
+  <img
+    src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logoColor=white&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMEgxNi45OVYxNC42N2MwLTEuMjctLjAyNS0yLjktMS43NzItMi45LTEuNzczIDAtMi4wNDggMS4zOC0yLjA0OCAyLjgxVjIwSDkuNzI5VjkuMDAxaDMuMzA5djEuNWguMDQ3Yy40NjItLjg3NSAxLjU5LTYuODQgNC4wOTQtLjg0IDEuMjEuMTYgMi4yNyAxLjE4IDIuMjcgMy4wNVYyMEh6TTUuMzM3IDcuNDMzYy0xLjEwNyAwLTIuMDA0LS45LTEuMDA0LTIuMDA0czEuODk3LTIuMDA0IDIuMDA0LTIuMDA0IDEuMDA0Ljg5NyAxLjAwNCAyLjAwNC0uODk3IDIuMDA0LTIuMDA0IDIuMDA0TTYuOTg2IDIwSDMuNjg1VjloMy4zMDF6Ii8+PC9zdmc+"
+    height="30"
+    alt="LinkedIn"
+  />
+</a>
+
 
   <a href="https://www.instagram.com/joao.inac.io/" target="_blank" style="margin-right: 10px;">
     <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" height="30">
