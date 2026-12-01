@@ -108,9 +108,27 @@
 "  width="100%">
 
    <img src="https://streak-stats.demolab.com?user=Joao-Inacio&locale=pt-br&mode=daily&theme=dark&hide_border=false&border_radius=5&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff" width="400" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Joao-Inacio&show_icons=true&theme=dark&hide_border=false&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff" width="400" />
+  
+<img
+  src="https://github-stats-extended.vercel.app/api?username=Joao-Inacio&show_icons=true&theme=dark&hide_border=false&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff"
+  width="400"
+  alt="GitHub Stats"
+/>
+
 
 </div>
 
 
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=Joao-Inacio&theme=high-contrast"/>
+
+
+
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Joao-Inacio&bg_color=000000&color=ffffff&title_color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&area=true&hide_border=true"
+  alt="GitHub Activity Graph"
+  width="100%"
+/>
+
+
+
+
+
